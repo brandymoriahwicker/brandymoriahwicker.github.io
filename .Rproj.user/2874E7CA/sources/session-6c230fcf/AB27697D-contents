@@ -1,0 +1,11 @@
+---
+title: "Assignment 4"
+page-layout: full
+title-block-banner: true
+---
+
+## Parts of Assignment 4
+
+-   [Part 1](Lab_ML04b.qmd)
+
+AI Disclosure: The AI models of Claude and ChatGPT were consulted for help with debugging R script and transferring R script to qmd files for website publishing.

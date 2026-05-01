@@ -1,0 +1,2 @@
+"0","# plot(cylinders, mpg)"
+"0","plot(Auto$cylinders, Auto$mpg)"

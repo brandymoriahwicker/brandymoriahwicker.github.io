@@ -1,0 +1,17 @@
+{
+  "hash": "4236021765d33bfb3b0204d74e570f74",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Assignment 1\"\nauthor: \"Brandy Moriah Wicker\"\ncategories: [Assignments]\npage-layout: full\ntitle-block-banner: true\n---\n\n\n## Assignment 1 Output\n\nThis page runs an external R script and displays all results and plots.\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stdout}\n\n```\nRows: 1,257\nColumns: 10\n$ vote       <fct> Tsai, Other, Tsai, Tsai, Tsai, Tsai, Tsai, Tsai, Other, Oth…\n$ gender     <fct> Female, Male, Female, Male, Female, Female, Male, Female, F…\n$ age        <dbl> 39, 63, 64, 75, 54, 64, 66, 25, 41, 57, 83, 43, 44, 34, 28,…\n$ edu        <dbl> 5, 5, 2, 1, 5, 1, 1, 2, 5, 5, 1, 5, 5, 3, 3, 3, 3, 1, 5, 3,…\n$ income     <dbl> 7.0, 8.0, 9.0, 1.0, 10.0, 2.0, 3.0, 5.5, 9.0, 1.0, 5.5, 5.0…\n$ Taiwanese  <dbl> 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1,…\n$ Econ_worse <dbl> 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1, 0, 0, 0, 1, 0, 1, 0,…\n$ Tondu      <fct> 5, 3, 4, 9, 6, 9, 5, 5, 5, 4, 9, 3, 5, 3, 3, 4, 1, 1, 4, 3,…\n$ Party      <fct> 25, 3, 6, 25, 24, 25, 6, 5, 3, 3, 25, 23, 7, 3, 25, 2, 10, …\n$ DPP        <dbl> 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1,…\n```\n\n\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-1.png){width=672}\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-2.png){width=672}\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-3.png){width=672}\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-4.png){width=672}\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-5.png){width=672}\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-6.png){width=672}\n:::\n\n::: {.cell-output .cell-output-stdout}\n\n```\nTraining set: 880 observations\nTest set: 377 observations\n```\n\n\n:::\n\n::: {.cell-output-display}\n![](Lab_ML0111_files/figure-html/unnamed-chunk-1-7.png){width=672}\n:::\n\n::: {.cell-output .cell-output-stdout}\n\n```\n\nCall:\n randomForest(formula = vote ~ age + gender + edu + income + Taiwanese +      Econ_worse + DPP, data = train_data, ntree = 500, importance = TRUE) \n               Type of random forest: classification\n                     Number of trees: 500\nNo. of variables tried at each split: 2\n\n        OOB estimate of  error rate: 19.77%\nConfusion matrix:\n      Other Tsai class.error\nOther   245   84   0.2553191\nTsai     90  461   0.1633394\n```\n\n\n:::\n:::\n",
+    "supporting": [
+      "Lab_ML0111_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

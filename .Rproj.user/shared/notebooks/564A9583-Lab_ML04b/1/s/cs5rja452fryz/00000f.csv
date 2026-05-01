@@ -1,0 +1,6 @@
+"0","#| echo: false"
+"0","#| message: false"
+"0","#| warning: false"
+"0",""
+"0","tstat_col2 <- textstat_collocations(toks_DOD, size = 2, min_count = 50)"
+"0","head(tstat_col2, 20)"

@@ -1,0 +1,15 @@
+---
+title: "Brandy Moriah Wicker"
+image: Wicker-Brandy-Studio Session-844.jpeg
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/brandy-moriah-wicker-51a91732/
+    - icon: github
+      text: Github
+      href: https://github.com
+---
+
+Brandy Moriah Wicker attained BAs in English and theatre and dance from The University of Texas at Austin and an MPA from the University of North Texas. She is currently a PhD student in public affairs at The University of Texas at Dallas. She has almost 20 years of experience in nonprofit administration and fundraising, primarily at arts organizations. Her research interests broadly include nonprofit management and effectiveness, with specific attention to cultural policy, public arts funding, arts outcomes, and grant personnel.

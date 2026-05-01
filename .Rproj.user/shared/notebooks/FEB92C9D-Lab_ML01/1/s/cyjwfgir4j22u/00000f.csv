@@ -1,0 +1,8 @@
+"0","#| echo: false"
+"0","#| message: false"
+"0","#| warning: false"
+"0",""
+"0","teds_numeric <- teds %>%"
+"0","  dplyr::select(age, edu, income, Taiwanese, Econ_worse, DPP) %>%"
+"0","  scale() %>%"
+"0","  as.data.frame()"

@@ -1,0 +1,2 @@
+"0",""
+"0","plot(x,y, pch=20, col = ""firebrick"") # Scatterplot for two numeric variables by default"

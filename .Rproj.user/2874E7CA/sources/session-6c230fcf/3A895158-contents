@@ -1,0 +1,433 @@
+---
+title: "Assignment 4b: US DOD China Military Power Reports"
+author: "Brandy Moriah Wicker"
+categories: [Assignments]
+page-layout: full
+title-block-banner: true
+---
+
+## US DOD China Military Power Reports (1999–2025)
+
+```{r setup}
+#| echo: false
+#| message: false
+#| warning: false
+
+library(tidyverse)
+library(pdftools)
+library(quanteda)
+library(quanteda.textstats)
+library(quanteda.textplots)
+library(quanteda.textmodels)
+library(topicmodels)
+library(scales)
+library(tictoc)
+
+PATH_DATA <- "/Users/bmwicker/my_website/posts/Assignment4/USDOD"
+SEED <- 6323
+```
+
+## 1. Load Data
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+pdf_files <- list.files(PATH_DATA, pattern = "\\.pdf$", full.names = TRUE,
+                        ignore.case = TRUE)
+cat("Found", length(pdf_files), "PDF files\n")
+
+read_pdf_safe <- function(filepath) {
+  tryCatch({
+    pages <- pdftools::pdf_text(filepath)
+    text <- paste(pages, collapse = "\n")
+    return(text)
+  }, error = function(e) {
+    warning("Failed to read: ", basename(filepath), " — ", e$message)
+    return(NA_character_)
+  })
+}
+
+DODq <- tibble(
+  doc_id = basename(pdf_files),
+  text   = map_chr(pdf_files, read_pdf_safe)
+)
+
+n_failed <- sum(is.na(DODq$text))
+if (n_failed > 0) {
+  cat("WARNING:", n_failed, "file(s) failed to read:\n")
+  print(DODq$doc_id[is.na(DODq$text)])
+  DODq <- filter(DODq, !is.na(text))
+}
+
+DODq$year   <- as.numeric(str_extract(DODq$doc_id, "\\d{4}"))
+DODq$doc_id <- paste0("USDOD_", DODq$year, ".pdf")
+DODq        <- arrange(DODq, year)
+
+cat("Successfully loaded", nrow(DODq), "reports spanning",
+    min(DODq$year), "to", max(DODq$year), "\n")
+```
+
+## 2. Build Corpus
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+corp_DOD <- corpus(DODq, text_field = "text")
+
+corp_DOD$president <- case_when(
+  corp_DOD$year <= 2000                         ~ "Clinton",
+  corp_DOD$year >= 2001 & corp_DOD$year <= 2008 ~ "Bush",
+  corp_DOD$year >= 2009 & corp_DOD$year <= 2016 ~ "Obama",
+  corp_DOD$year >= 2017 & corp_DOD$year <= 2020 ~ "Trump",
+  corp_DOD$year >= 2021 & corp_DOD$year <= 2024 ~ "Biden",
+  corp_DOD$year >= 2025                         ~ "Trump II",
+  TRUE                                          ~ NA_character_
+)
+
+summary(corp_DOD, 5)
+table(corp_DOD$president)
+```
+
+## 3. Tokenization and DFM
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+toks_DOD <- tokens(corp_DOD, remove_punct = TRUE, remove_numbers = TRUE) %>%
+  tokens_remove(stopwords("english")) %>%
+  tokens_remove(c("page", "figure", "table", "appendix", "chapter",
+                  "https", "www", "pdf", "gov"))
+
+dfmat_DOD <- dfm(toks_DOD)
+
+cat("DFM dimensions:", dim(dfmat_DOD), "\n")
+cat("Documents:", ndoc(dfmat_DOD), "| Features:", nfeat(dfmat_DOD), "\n")
+```
+
+## 4. Exploratory Text Analysis
+
+### Top 30 Features
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 6
+
+topfeat <- topfeatures(dfmat_DOD, 30)
+data.frame(feature = names(topfeat), freq = topfeat) %>%
+  ggplot(aes(x = reorder(feature, freq), y = freq)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  labs(title = "Top 30 Features across All DOD China Reports",
+       x = NULL, y = "Frequency") +
+  theme_bw(base_size = 18)
+```
+
+### Key Term Trends Over Time
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 10
+#| fig-height: 8
+
+dfmat_year <- dfm_group(dfmat_DOD, groups = corp_DOD$year)
+
+key_terms <- c("taiwan", "pla", "nuclear", "cyber", "missile",
+               "threat", "aircraft", "carrier", "space", "ai")
+
+term_trends <- convert(dfmat_year, to = "data.frame") %>%
+  dplyr::select(doc_id, any_of(key_terms)) %>%
+  mutate(year = as.numeric(str_extract(doc_id, "\\d{4}"))) %>%
+  pivot_longer(-c(doc_id, year), names_to = "term", values_to = "count")
+
+doc_lengths <- ntoken(dfmat_year)
+term_trends <- term_trends %>%
+  left_join(tibble(doc_id = names(doc_lengths), total = doc_lengths), by = "doc_id") %>%
+  mutate(rate = count / total * 10000)
+
+ggplot(term_trends, aes(x = year, y = rate, color = term)) +
+  geom_line(linewidth = 0.8) +
+  geom_point(size = 1.5) +
+  facet_wrap(~term, scales = "free_y", ncol = 2) +
+  labs(title = "Key Term Frequency in DOD China Reports (per 10,000 words)",
+       x = "Year", y = "Rate per 10,000 words") +
+  theme_bw(base_size = 14) +
+  theme(legend.position = "none")
+```
+
+### Keyness: Trump vs Other Administrations
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 6
+
+tstat_key <- textstat_keyness(
+  dfmat_DOD,
+  target = corp_DOD$president %in% c("Trump", "Trump II"),
+  measure = "lr"
+)
+
+textplot_keyness(tstat_key, n = 15,
+                 color = c("steelblue", "slategray")) +
+  labs(title = "Keyness: Trump-era vs. Other Administrations",
+       subtitle = "Log-likelihood ratio (LLR)") +
+  theme_bw(base_size = 16) +
+  theme(legend.position = "bottom")
+```
+
+### Collocations
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+tstat_col2 <- textstat_collocations(toks_DOD, size = 2, min_count = 50)
+head(tstat_col2, 20)
+
+tstat_col3 <- textstat_collocations(toks_DOD, size = 3, min_count = 30)
+head(tstat_col3, 15)
+```
+
+## 5. What is Wordfish?
+
+Wordfish is an **unsupervised scaling model** for political text. It estimates where documents sit along a single latent dimension based on word frequencies alone — no labeled training data needed.
+
+The model assumes word counts follow a Poisson distribution and estimates:
+
+-   **Document positions (θ)**: where each document sits on the latent scale
+-   **Word discriminating power (β)**: which words best distinguish documents
+-   **Alpha**: document-level fixed effects (accounts for document length)
+-   **Psi**: word-level fixed effects (accounts for overall word frequency)
+
+It is commonly used to compare policy positions of governments, parties, or — as here — how DOD threat assessments of China have shifted across administrations.
+
+## Run Wordfish on DOD Reports
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+dfmat_wf <- dfm_trim(dfmat_DOD, min_termfreq = 10, max_docfreq = 0.95,
+                     docfreq_type = "prop")
+
+anchor_early <- which(docnames(dfmat_wf) == "USDOD_2000.pdf")
+anchor_late  <- which(docnames(dfmat_wf) == "USDOD_2023.pdf")
+
+cat("Anchor documents:",
+    docnames(dfmat_wf)[anchor_early], "(early) and",
+    docnames(dfmat_wf)[anchor_late], "(late)\n")
+
+tmod_wf <- textmodel_wordfish(dfmat_wf, dir = c(anchor_early, anchor_late))
+summary(tmod_wf)
+```
+
+### Document Positions
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 5
+
+textplot_scale1d(tmod_wf)
+```
+
+### Document Positions by President
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 5
+
+textplot_scale1d(tmod_wf, groups = dfmat_wf$president,
+                 highlighted_color = "firebrick")
+```
+
+### Feature Positions
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 6
+
+textplot_scale1d(tmod_wf, margin = "features",
+                 highlighted = c("taiwan", "pla", "nuclear", "missile",
+                                 "cyber", "space", "carrier", "ai"),
+                 highlighted_color = "firebrick")
+```
+
+### Theta Over Time
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 10
+#| fig-height: 6
+
+pres_colors <- c(
+  "Clinton"  = "#9467bd",
+  "Bush"     = "#1f78b4",
+  "Obama"    = "#33a02c",
+  "Trump"    = "#e31a1c",
+  "Biden"    = "#ff7f00",
+  "Trump II" = "#d62728"
+)
+
+doc_pos <- data.frame(
+  document  = docnames(dfmat_wf),
+  theta     = tmod_wf$theta,
+  year      = as.numeric(str_extract(docnames(dfmat_wf), "\\d{4}")),
+  president = dfmat_wf$president,
+  stringsAsFactors = FALSE
+) %>% arrange(year)
+
+ggplot(doc_pos, aes(x = year, y = theta)) +
+  geom_line(color = "gray60", linetype = "dashed") +
+  geom_point(aes(color = president), size = 3) +
+  geom_text(aes(label = year), vjust = -1.2, size = 3) +
+  geom_smooth(method = "loess", se = TRUE, color = "gray40",
+              alpha = 0.15, linewidth = 0.5) +
+  scale_color_manual(values = pres_colors) +
+  labs(title = "DOD China Report Positioning by Year (Wordfish)",
+       subtitle = "Estimated latent position over time",
+       x = "Year", y = "Theta",
+       color = "President") +
+  theme_bw(base_size = 16) +
+  theme(plot.title = element_text(hjust = 0.5, face = "bold"),
+        plot.subtitle = element_text(hjust = 0.5),
+        legend.position = "bottom")
+```
+
+## 6. Correspondence Analysis
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 5
+
+tmod_ca <- textmodel_ca(dfmat_wf)
+
+textplot_scale1d(tmod_ca, groups = dfmat_wf$president)
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 9
+#| fig-height: 6
+
+dat_ca <- data.frame(
+  dim1      = tmod_ca$rowcoord[, 1],
+  dim2      = tmod_ca$rowcoord[, 2],
+  document  = rownames(tmod_ca$rowcoord),
+  stringsAsFactors = FALSE
+)
+dat_ca$year      <- as.numeric(str_extract(dat_ca$document, "\\d{4}"))
+dat_ca$president <- dfmat_wf$president
+
+ggplot(dat_ca, aes(x = dim1, y = dim2, color = president)) +
+  geom_point(size = 3) +
+  geom_text(aes(label = year), vjust = -1, size = 3) +
+  scale_color_manual(values = pres_colors) +
+  labs(title = "Correspondence Analysis: DOD China Reports",
+       x = "Dimension 1", y = "Dimension 2") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "bottom")
+```
+
+## 7. Topic Model (LDA)
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+toks_para <- tokens(corpus_reshape(corp_DOD, to = "paragraphs"),
+                    remove_punct = TRUE, remove_numbers = TRUE) %>%
+  tokens_remove(stopwords("english"))
+
+dfmat_para <- dfm(toks_para) %>%
+  dfm_trim(min_termfreq = 5, min_docfreq = 3)
+
+dtm_para <- convert(dfmat_para, to = "topicmodels")
+
+set.seed(SEED)
+lda_model <- LDA(dtm_para, method = "Gibbs", k = 5,
+                 control = list(seed = SEED, burnin = 500, iter = 1000))
+
+terms(lda_model, 10)
+```
+
+## 8. Sentiment Analysis
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| fig-width: 10
+#| fig-height: 6
+
+dfmat_sent <- dfm_lookup(dfmat_DOD, dictionary = data_dictionary_LSD2015)
+
+sent_df <- convert(dfmat_sent, to = "data.frame") %>%
+  mutate(
+    year      = as.numeric(str_extract(doc_id, "\\d{4}")),
+    net       = positive - negative,
+    total     = ntoken(corp_DOD),
+    sent_rate = net / total,
+    president = corp_DOD$president
+  )
+
+ggplot(sent_df, aes(x = year, y = sent_rate, color = president)) +
+  geom_line(color = "gray60", linetype = "dashed") +
+  geom_point(size = 3) +
+  geom_smooth(method = "loess", se = TRUE, color = "gray40", alpha = 0.15) +
+  geom_hline(yintercept = 0, linetype = "dotted") +
+  scale_color_manual(values = pres_colors) +
+  labs(title = "Net Sentiment of DOD China Reports over Time",
+       subtitle = "LSD2015: (positive - negative) / total tokens",
+       x = "Year", y = "Net Sentiment Rate",
+       color = "President") +
+  theme_bw(base_size = 16) +
+  theme(legend.position = "bottom")
+```
+
+## 9. Summary
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+cat("\n========== ANALYSIS SUMMARY ==========\n")
+cat("Reports analyzed:", ndoc(corp_DOD), "\n")
+cat("Year range:", min(DODq$year), "-", max(DODq$year), "\n")
+cat("Presidents:", paste(unique(corp_DOD$president), collapse = ", "), "\n")
+cat("DFM dimensions:", dim(dfmat_DOD), "\n")
+cat("Wordfish theta range:", round(range(tmod_wf$theta), 3), "\n")
+cat("=======================================\n")
+```

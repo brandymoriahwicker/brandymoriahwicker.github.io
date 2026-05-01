@@ -1,0 +1,7 @@
+"0","attach(Auto)"
+"2","The following object is masked _by_ .GlobalEnv:
+
+    cylinders
+
+"
+"0","plot(cylinders, mpg)"

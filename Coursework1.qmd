@@ -1,0 +1,5 @@
+---
+title: "Coursework"
+page-layout: full
+title-block-banner: true
+---

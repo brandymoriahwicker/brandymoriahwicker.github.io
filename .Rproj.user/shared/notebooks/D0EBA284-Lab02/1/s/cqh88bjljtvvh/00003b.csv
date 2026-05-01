@@ -1,0 +1,2 @@
+"0","#pairs(Auto)"
+"0","pairs(~ mpg + displacement + horsepower + weight + acceleration, Auto)"

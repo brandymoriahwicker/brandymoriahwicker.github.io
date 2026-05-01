@@ -1,0 +1,274 @@
+---
+title: "Assignment 1"
+author: "Brandy Moriah Wicker"
+categories: [Assignments]
+page-layout: full
+title-block-banner: true
+---
+
+## Questions 4-8 Output
+
+```{r setup}
+#| echo: false
+#| message: false
+#| warning: false
+
+library(haven)
+library(tidyverse)
+library(ggplot2)
+```
+
+## Q4. Load Data and Identify Problems
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+TEDS_2016 <- haven::read_dta("https://github.com/datageneration/home/blob/master/DataProgramming/data/TEDS_2016.dta?raw=true")
+
+dim(TEDS_2016)
+glimpse(TEDS_2016)
+summary(TEDS_2016)
+```
+
+**Problems encountered:**
+
+-   Many variables are stored as numeric but represent categorical data (e.g. Tondu, Party, female)
+-   Missing values coded as special numbers (e.g. 9, 99) rather than NA
+-   Variable labels are not immediately visible without referencing the codebook
+
+## Q5. Missing Values
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Count missing values per variable
+missing_summary <- TEDS_2016 %>%
+  summarise(across(everything(), ~sum(is.na(.)))) %>%
+  pivot_longer(everything(), names_to = "variable", values_to = "n_missing") %>%
+  filter(n_missing > 0) %>%
+  arrange(desc(n_missing))
+
+print(missing_summary)
+
+# Visualize missing values
+missing_summary %>%
+  ggplot(aes(x = reorder(variable, n_missing), y = n_missing)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  labs(title = "Missing Values by Variable",
+       x = NULL, y = "Count of Missing Values") +
+  theme_minimal(base_size = 18)
+
+# Drop missing values for analysis
+teds <- TEDS_2016 %>%
+  dplyr::select(Tondu, female, DPP, age, income, edu, Taiwanese, Econ_worse, votetsai) %>%
+  drop_na()
+
+cat("Rows after dropping NA:", nrow(teds), "\n")
+```
+
+## Q6. Relationship Between Tondu and Other Variables
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+teds <- teds %>%
+  mutate(Tondu = as.numeric(Tondu),
+         female = factor(female, levels = c(0,1), labels = c("Male", "Female")))
+
+# Tondu vs Female
+ggplot(teds, aes(x = factor(Tondu), fill = female)) +
+  geom_bar(position = "fill") +
+  scale_fill_manual(values = c("Male" = "#2980b9", "Female" = "#e74c3c")) +
+  labs(title = "Tondu by Gender",
+       x = "Tondu", y = "Proportion", fill = "Gender") +
+  theme_minimal(base_size = 18)
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Tondu vs Age
+ggplot(teds, aes(x = factor(Tondu), y = age, fill = factor(Tondu))) +
+  geom_boxplot() +
+  labs(title = "Age Distribution by Tondu",
+       x = "Tondu", y = "Age") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Tondu vs Education
+ggplot(teds, aes(x = factor(Tondu), y = edu, fill = factor(Tondu))) +
+  geom_boxplot() +
+  labs(title = "Education by Tondu",
+       x = "Tondu", y = "Education Level") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Tondu vs Income
+ggplot(teds, aes(x = factor(Tondu), y = income, fill = factor(Tondu))) +
+  geom_boxplot() +
+  labs(title = "Income by Tondu",
+       x = "Tondu", y = "Income") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Tondu vs Taiwanese Identity
+ggplot(teds, aes(x = factor(Tondu), y = Taiwanese, fill = factor(Tondu))) +
+  geom_boxplot() +
+  labs(title = "Taiwanese Identity by Tondu",
+       x = "Tondu", y = "Taiwanese Identity") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Tondu vs DPP
+ggplot(teds, aes(x = factor(Tondu), y = DPP, fill = factor(Tondu))) +
+  geom_boxplot() +
+  labs(title = "DPP Support by Tondu",
+       x = "Tondu", y = "DPP") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Tondu vs Econ_worse
+ggplot(teds, aes(x = factor(Tondu), y = Econ_worse, fill = factor(Tondu))) +
+  geom_boxplot() +
+  labs(title = "Economic Pessimism by Tondu",
+       x = "Tondu", y = "Econ Worse") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+## Q7. Votetsai Variable
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+teds <- teds %>%
+  mutate(vote = factor(votetsai, levels = c(0,1), labels = c("Other", "Tsai")))
+
+# Vote distribution
+ggplot(teds, aes(x = vote, fill = vote)) +
+  geom_bar() +
+  scale_fill_manual(values = c("Other" = "#2980b9", "Tsai" = "#27ae60")) +
+  labs(title = "Vote Choice Distribution",
+       subtitle = "TEDS 2016: Tsai Ing-wen vs. Other",
+       x = "Vote Choice", y = "Count") +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Vote vs Tondu
+ggplot(teds, aes(x = factor(Tondu), fill = vote)) +
+  geom_bar(position = "fill") +
+  scale_fill_manual(values = c("Other" = "#2980b9", "Tsai" = "#27ae60")) +
+  labs(title = "Vote Choice by Tondu",
+       x = "Tondu", y = "Proportion", fill = "Vote") +
+  theme_minimal(base_size = 18)
+```
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Vote vs Gender
+ggplot(teds, aes(x = female, fill = vote)) +
+  geom_bar(position = "fill") +
+  scale_fill_manual(values = c("Other" = "#2980b9", "Tsai" = "#27ae60")) +
+  labs(title = "Vote Choice by Gender",
+       x = "Gender", y = "Proportion", fill = "Vote") +
+  theme_minimal(base_size = 18)
+```
+
+## Q8. Frequency Table and Barchart of Tondu
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+# Recode Tondu with labels
+TEDS_2016$Tondu <- as.numeric(TEDS_2016$Tondu, labels = c(
+  "Unification now",
+  "Status quo, unif. in future",
+  "Status quo, decide later",
+  "Status quo forever",
+  "Status quo, indep. in future",
+  "Independence now",
+  "No response"
+))
+
+tondu_labels <- c(
+  "1" = "Unification now",
+  "2" = "Status quo, unif. in future",
+  "3" = "Status quo, decide later",
+  "4" = "Status quo forever",
+  "5" = "Status quo, indep. in future",
+  "6" = "Independence now",
+  "9" = "No response"
+)
+
+# Frequency table
+tondu_freq <- TEDS_2016 %>%
+  filter(!is.na(Tondu)) %>%
+  count(Tondu) %>%
+  mutate(label = tondu_labels[as.character(Tondu)],
+         pct = round(n / sum(n) * 100, 1))
+
+print(tondu_freq)
+
+# Barchart
+ggplot(tondu_freq, aes(x = factor(Tondu), y = n, fill = factor(Tondu))) +
+  geom_col() +
+  geom_text(aes(label = paste0(pct, "%")), vjust = -0.5, size = 5) +
+  scale_x_discrete(labels = tondu_labels) +
+  labs(title = "Frequency of Tondu Responses",
+       x = NULL, y = "Count") +
+  theme_minimal(base_size = 16) +
+  theme(legend.position = "none",
+        axis.text.x = element_text(angle = 45, hjust = 1))
+```

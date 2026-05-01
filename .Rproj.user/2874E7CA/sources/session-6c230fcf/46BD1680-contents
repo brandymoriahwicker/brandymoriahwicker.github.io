@@ -1,0 +1,47 @@
+---
+title: "Assignment 2"
+author: "Brandy Moriah Wicker"
+categories: [Assignments]
+page-layout: full
+title-block-banner: true
+---
+
+Step 2
+
+ChatGPT:
+
+Structure: It included methodology and followed a systematic review.
+
+Synthesis: It synthesized the material.
+
+Trends and Gaps: It addressed these.
+
+Hypothesis: It wrote about how to create a hypothesis but did not create one.
+
+References: It had no references, but it seemed like there may have been Arabic sources because it randomly switched into Arabic.
+
+Co-Pilot:
+
+Structure: The structure devolved into an outline. It was very unusable.
+
+Synthesis: It did provide these but in very quick bullet points.
+
+Trends and Gaps: It addressed these.
+
+Hypothesis: It created a research hypothesis from a literature perspective but not a testable hypothesis.
+
+References: No references.
+
+Grok:
+
+Structure: It included methodology and followed a systematic review.
+
+Synthesis: Grok synthesized the information well.
+
+Trends and Gaps: It clearly demonstrated these.
+
+Hypothesis: It created a research hypothesis from a literature perspective but not a testable hypothesis.
+
+References: It provided one reference that was not hallucinated.
+
+Overall, Grok was the only AI that remotely fulfilled the multiple levels that the prompt required. Co-pilot was completely unusable, and ChatGPT was just an overview of what someone could do to research this topic.

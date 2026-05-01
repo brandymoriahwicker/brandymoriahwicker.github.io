@@ -1,0 +1,7 @@
+"0","Auto=read.table(""https://www.statlearning.com/s/Auto.data"",header=T,na.strings=""?"")"
+"0","dim(Auto)"
+"1","[1]"
+"1"," 397"
+"1","   9"
+"1","
+"

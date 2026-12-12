@@ -1,0 +1,725 @@
+date,hits,keyword,geo,time,gprop,category
+2026-12-11T04:08:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:16:00Z,50,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:24:00Z,55,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:32:00Z,61,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:40:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:48:00Z,67,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:56:00Z,58,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:04:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:12:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:20:00Z,56,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:28:00Z,57,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:36:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:44:00Z,57,Donald Trump,US,now 1-d,web,0
+2026-12-11T05:52:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:00:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:08:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:16:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:24:00Z,46,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:32:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:40:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:48:00Z,56,Donald Trump,US,now 1-d,web,0
+2026-12-11T06:56:00Z,55,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:04:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:12:00Z,29,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:20:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:28:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:36:00Z,46,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:44:00Z,54,Donald Trump,US,now 1-d,web,0
+2026-12-11T07:52:00Z,54,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:00:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:08:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:16:00Z,57,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:24:00Z,57,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:32:00Z,35,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:40:00Z,31,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:48:00Z,33,Donald Trump,US,now 1-d,web,0
+2026-12-11T08:56:00Z,37,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:04:00Z,60,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:12:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:20:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:28:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:36:00Z,36,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:44:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T09:52:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:00:00Z,64,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:08:00Z,42,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:16:00Z,68,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:24:00Z,50,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:32:00Z,63,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:40:00Z,42,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:48:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T10:56:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:04:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:12:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:20:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:28:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:36:00Z,61,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:44:00Z,50,Donald Trump,US,now 1-d,web,0
+2026-12-11T11:52:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:00:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:08:00Z,46,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:16:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:24:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:32:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:40:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:48:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T12:56:00Z,56,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:04:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:12:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:20:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:28:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:36:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:44:00Z,46,Donald Trump,US,now 1-d,web,0
+2026-12-11T13:52:00Z,42,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:00:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:08:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:16:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:24:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:32:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:40:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:48:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T14:56:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:04:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:12:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:20:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:28:00Z,36,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:36:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:44:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T15:52:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:00:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:08:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:16:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:24:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:32:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:40:00Z,38,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:48:00Z,42,Donald Trump,US,now 1-d,web,0
+2026-12-11T16:56:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:04:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:12:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:20:00Z,38,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:28:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:36:00Z,39,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:44:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T17:52:00Z,37,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:00:00Z,33,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:08:00Z,37,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:16:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:24:00Z,37,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:32:00Z,38,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:40:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:48:00Z,38,Donald Trump,US,now 1-d,web,0
+2026-12-11T18:56:00Z,38,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:04:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:12:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:20:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:28:00Z,37,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:36:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:44:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T19:52:00Z,43,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:00:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:08:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:16:00Z,40,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:24:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:32:00Z,37,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:40:00Z,42,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:48:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T20:56:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:04:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:12:00Z,44,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:20:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:28:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:36:00Z,49,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:44:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T21:52:00Z,46,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:00:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:08:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:16:00Z,54,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:24:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:32:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:40:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:48:00Z,45,Donald Trump,US,now 1-d,web,0
+2026-12-11T22:56:00Z,46,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:04:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:12:00Z,57,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:20:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:28:00Z,55,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:36:00Z,64,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:44:00Z,58,Donald Trump,US,now 1-d,web,0
+2026-12-11T23:52:00Z,65,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:00:00Z,69,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:08:00Z,66,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:16:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:24:00Z,66,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:32:00Z,59,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:40:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:48:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T00:56:00Z,57,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:04:00Z,54,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:12:00Z,47,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:20:00Z,55,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:28:00Z,58,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:36:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:44:00Z,55,Donald Trump,US,now 1-d,web,0
+2026-12-12T01:52:00Z,53,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:00:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:08:00Z,42,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:16:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:24:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:32:00Z,48,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:40:00Z,55,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:48:00Z,54,Donald Trump,US,now 1-d,web,0
+2026-12-12T02:56:00Z,41,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:04:00Z,50,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:12:00Z,61,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:20:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:28:00Z,51,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:36:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:44:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T03:52:00Z,63,Donald Trump,US,now 1-d,web,0
+2026-12-12T04:00:00Z,52,Donald Trump,US,now 1-d,web,0
+2026-12-12T04:08:00Z,64,Donald Trump,US,now 1-d,web,0
+2026-12-11T04:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:16:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:24:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:32:00Z,7,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:40:00Z,9,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:48:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:56:00Z,8,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:04:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:12:00Z,7,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:20:00Z,7,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:28:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:36:00Z,10,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:44:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T05:52:00Z,9,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:00:00Z,9,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:08:00Z,8,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:16:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:24:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:32:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:40:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:48:00Z,10,Kamala Harris,US,now 1-d,web,0
+2026-12-11T06:56:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:04:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:12:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:20:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:28:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:36:00Z,14,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:44:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T07:52:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:00:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:16:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:24:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:32:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:40:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:48:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T08:56:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:04:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:12:00Z,23,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:20:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:28:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:36:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:44:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T09:52:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:00:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:16:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:24:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:32:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:40:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:48:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T10:56:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:04:00Z,16,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:12:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:20:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:28:00Z,13,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:36:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:44:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T11:52:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:00:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:16:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:24:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:32:00Z,8,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:40:00Z,8,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:48:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T12:56:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:04:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:12:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:20:00Z,9,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:28:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:36:00Z,8,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:44:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T13:52:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:00:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:16:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:24:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:32:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:40:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:48:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T14:56:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:04:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:12:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:20:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:28:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:36:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:44:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T15:52:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:00:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:08:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:16:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:24:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:32:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:40:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:48:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T16:56:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:04:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:12:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:20:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:28:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:36:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:44:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T17:52:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:00:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:08:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:16:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:24:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:32:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:40:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:48:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T18:56:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:04:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:12:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:20:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:28:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:36:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:44:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T19:52:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:00:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:08:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:16:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:24:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:32:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:40:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:48:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T20:56:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:04:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:12:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:20:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:28:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:36:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:44:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T21:52:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:00:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:08:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:16:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:24:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:32:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:40:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:48:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T22:56:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:04:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:12:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:20:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:28:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:36:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:44:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-11T23:52:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:00:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:08:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:16:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:24:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:32:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:40:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:48:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T00:56:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:04:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:12:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:20:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:28:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:36:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:44:00Z,4,Kamala Harris,US,now 1-d,web,0
+2026-12-12T01:52:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:00:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:16:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:24:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:32:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:40:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:48:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T02:56:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:04:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:12:00Z,3,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:20:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:28:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:36:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:44:00Z,6,Kamala Harris,US,now 1-d,web,0
+2026-12-12T03:52:00Z,5,Kamala Harris,US,now 1-d,web,0
+2026-12-12T04:00:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-12T04:08:00Z,0,Kamala Harris,US,now 1-d,web,0
+2026-12-11T04:08:00Z,87,election,US,now 1-d,web,0
+2026-12-11T04:16:00Z,74,election,US,now 1-d,web,0
+2026-12-11T04:24:00Z,92,election,US,now 1-d,web,0
+2026-12-11T04:32:00Z,81,election,US,now 1-d,web,0
+2026-12-11T04:40:00Z,69,election,US,now 1-d,web,0
+2026-12-11T04:48:00Z,82,election,US,now 1-d,web,0
+2026-12-11T04:56:00Z,73,election,US,now 1-d,web,0
+2026-12-11T05:04:00Z,79,election,US,now 1-d,web,0
+2026-12-11T05:12:00Z,84,election,US,now 1-d,web,0
+2026-12-11T05:20:00Z,77,election,US,now 1-d,web,0
+2026-12-11T05:28:00Z,83,election,US,now 1-d,web,0
+2026-12-11T05:36:00Z,84,election,US,now 1-d,web,0
+2026-12-11T05:44:00Z,65,election,US,now 1-d,web,0
+2026-12-11T05:52:00Z,100,election,US,now 1-d,web,0
+2026-12-11T06:00:00Z,80,election,US,now 1-d,web,0
+2026-12-11T06:08:00Z,84,election,US,now 1-d,web,0
+2026-12-11T06:16:00Z,86,election,US,now 1-d,web,0
+2026-12-11T06:24:00Z,85,election,US,now 1-d,web,0
+2026-12-11T06:32:00Z,66,election,US,now 1-d,web,0
+2026-12-11T06:40:00Z,68,election,US,now 1-d,web,0
+2026-12-11T06:48:00Z,67,election,US,now 1-d,web,0
+2026-12-11T06:56:00Z,76,election,US,now 1-d,web,0
+2026-12-11T07:04:00Z,75,election,US,now 1-d,web,0
+2026-12-11T07:12:00Z,77,election,US,now 1-d,web,0
+2026-12-11T07:20:00Z,72,election,US,now 1-d,web,0
+2026-12-11T07:28:00Z,70,election,US,now 1-d,web,0
+2026-12-11T07:36:00Z,66,election,US,now 1-d,web,0
+2026-12-11T07:44:00Z,71,election,US,now 1-d,web,0
+2026-12-11T07:52:00Z,66,election,US,now 1-d,web,0
+2026-12-11T08:00:00Z,72,election,US,now 1-d,web,0
+2026-12-11T08:08:00Z,71,election,US,now 1-d,web,0
+2026-12-11T08:16:00Z,57,election,US,now 1-d,web,0
+2026-12-11T08:24:00Z,84,election,US,now 1-d,web,0
+2026-12-11T08:32:00Z,74,election,US,now 1-d,web,0
+2026-12-11T08:40:00Z,82,election,US,now 1-d,web,0
+2026-12-11T08:48:00Z,78,election,US,now 1-d,web,0
+2026-12-11T08:56:00Z,58,election,US,now 1-d,web,0
+2026-12-11T09:04:00Z,56,election,US,now 1-d,web,0
+2026-12-11T09:12:00Z,74,election,US,now 1-d,web,0
+2026-12-11T09:20:00Z,68,election,US,now 1-d,web,0
+2026-12-11T09:28:00Z,98,election,US,now 1-d,web,0
+2026-12-11T09:36:00Z,56,election,US,now 1-d,web,0
+2026-12-11T09:44:00Z,51,election,US,now 1-d,web,0
+2026-12-11T09:52:00Z,57,election,US,now 1-d,web,0
+2026-12-11T10:00:00Z,78,election,US,now 1-d,web,0
+2026-12-11T10:08:00Z,57,election,US,now 1-d,web,0
+2026-12-11T10:16:00Z,73,election,US,now 1-d,web,0
+2026-12-11T10:24:00Z,63,election,US,now 1-d,web,0
+2026-12-11T10:32:00Z,74,election,US,now 1-d,web,0
+2026-12-11T10:40:00Z,90,election,US,now 1-d,web,0
+2026-12-11T10:48:00Z,70,election,US,now 1-d,web,0
+2026-12-11T10:56:00Z,80,election,US,now 1-d,web,0
+2026-12-11T11:04:00Z,75,election,US,now 1-d,web,0
+2026-12-11T11:12:00Z,69,election,US,now 1-d,web,0
+2026-12-11T11:20:00Z,72,election,US,now 1-d,web,0
+2026-12-11T11:28:00Z,58,election,US,now 1-d,web,0
+2026-12-11T11:36:00Z,68,election,US,now 1-d,web,0
+2026-12-11T11:44:00Z,63,election,US,now 1-d,web,0
+2026-12-11T11:52:00Z,80,election,US,now 1-d,web,0
+2026-12-11T12:00:00Z,85,election,US,now 1-d,web,0
+2026-12-11T12:08:00Z,81,election,US,now 1-d,web,0
+2026-12-11T12:16:00Z,73,election,US,now 1-d,web,0
+2026-12-11T12:24:00Z,76,election,US,now 1-d,web,0
+2026-12-11T12:32:00Z,64,election,US,now 1-d,web,0
+2026-12-11T12:40:00Z,67,election,US,now 1-d,web,0
+2026-12-11T12:48:00Z,70,election,US,now 1-d,web,0
+2026-12-11T12:56:00Z,83,election,US,now 1-d,web,0
+2026-12-11T13:04:00Z,78,election,US,now 1-d,web,0
+2026-12-11T13:12:00Z,63,election,US,now 1-d,web,0
+2026-12-11T13:20:00Z,68,election,US,now 1-d,web,0
+2026-12-11T13:28:00Z,79,election,US,now 1-d,web,0
+2026-12-11T13:36:00Z,66,election,US,now 1-d,web,0
+2026-12-11T13:44:00Z,75,election,US,now 1-d,web,0
+2026-12-11T13:52:00Z,71,election,US,now 1-d,web,0
+2026-12-11T14:00:00Z,73,election,US,now 1-d,web,0
+2026-12-11T14:08:00Z,76,election,US,now 1-d,web,0
+2026-12-11T14:16:00Z,74,election,US,now 1-d,web,0
+2026-12-11T14:24:00Z,79,election,US,now 1-d,web,0
+2026-12-11T14:32:00Z,76,election,US,now 1-d,web,0
+2026-12-11T14:40:00Z,75,election,US,now 1-d,web,0
+2026-12-11T14:48:00Z,84,election,US,now 1-d,web,0
+2026-12-11T14:56:00Z,77,election,US,now 1-d,web,0
+2026-12-11T15:04:00Z,74,election,US,now 1-d,web,0
+2026-12-11T15:12:00Z,74,election,US,now 1-d,web,0
+2026-12-11T15:20:00Z,82,election,US,now 1-d,web,0
+2026-12-11T15:28:00Z,79,election,US,now 1-d,web,0
+2026-12-11T15:36:00Z,71,election,US,now 1-d,web,0
+2026-12-11T15:44:00Z,69,election,US,now 1-d,web,0
+2026-12-11T15:52:00Z,71,election,US,now 1-d,web,0
+2026-12-11T16:00:00Z,69,election,US,now 1-d,web,0
+2026-12-11T16:08:00Z,78,election,US,now 1-d,web,0
+2026-12-11T16:16:00Z,71,election,US,now 1-d,web,0
+2026-12-11T16:24:00Z,72,election,US,now 1-d,web,0
+2026-12-11T16:32:00Z,69,election,US,now 1-d,web,0
+2026-12-11T16:40:00Z,78,election,US,now 1-d,web,0
+2026-12-11T16:48:00Z,70,election,US,now 1-d,web,0
+2026-12-11T16:56:00Z,71,election,US,now 1-d,web,0
+2026-12-11T17:04:00Z,65,election,US,now 1-d,web,0
+2026-12-11T17:12:00Z,73,election,US,now 1-d,web,0
+2026-12-11T17:20:00Z,71,election,US,now 1-d,web,0
+2026-12-11T17:28:00Z,78,election,US,now 1-d,web,0
+2026-12-11T17:36:00Z,73,election,US,now 1-d,web,0
+2026-12-11T17:44:00Z,67,election,US,now 1-d,web,0
+2026-12-11T17:52:00Z,66,election,US,now 1-d,web,0
+2026-12-11T18:00:00Z,64,election,US,now 1-d,web,0
+2026-12-11T18:08:00Z,68,election,US,now 1-d,web,0
+2026-12-11T18:16:00Z,75,election,US,now 1-d,web,0
+2026-12-11T18:24:00Z,63,election,US,now 1-d,web,0
+2026-12-11T18:32:00Z,66,election,US,now 1-d,web,0
+2026-12-11T18:40:00Z,61,election,US,now 1-d,web,0
+2026-12-11T18:48:00Z,68,election,US,now 1-d,web,0
+2026-12-11T18:56:00Z,69,election,US,now 1-d,web,0
+2026-12-11T19:04:00Z,78,election,US,now 1-d,web,0
+2026-12-11T19:12:00Z,70,election,US,now 1-d,web,0
+2026-12-11T19:20:00Z,64,election,US,now 1-d,web,0
+2026-12-11T19:28:00Z,71,election,US,now 1-d,web,0
+2026-12-11T19:36:00Z,70,election,US,now 1-d,web,0
+2026-12-11T19:44:00Z,61,election,US,now 1-d,web,0
+2026-12-11T19:52:00Z,64,election,US,now 1-d,web,0
+2026-12-11T20:00:00Z,54,election,US,now 1-d,web,0
+2026-12-11T20:08:00Z,65,election,US,now 1-d,web,0
+2026-12-11T20:16:00Z,67,election,US,now 1-d,web,0
+2026-12-11T20:24:00Z,62,election,US,now 1-d,web,0
+2026-12-11T20:32:00Z,61,election,US,now 1-d,web,0
+2026-12-11T20:40:00Z,66,election,US,now 1-d,web,0
+2026-12-11T20:48:00Z,60,election,US,now 1-d,web,0
+2026-12-11T20:56:00Z,57,election,US,now 1-d,web,0
+2026-12-11T21:04:00Z,58,election,US,now 1-d,web,0
+2026-12-11T21:12:00Z,55,election,US,now 1-d,web,0
+2026-12-11T21:20:00Z,58,election,US,now 1-d,web,0
+2026-12-11T21:28:00Z,59,election,US,now 1-d,web,0
+2026-12-11T21:36:00Z,65,election,US,now 1-d,web,0
+2026-12-11T21:44:00Z,55,election,US,now 1-d,web,0
+2026-12-11T21:52:00Z,52,election,US,now 1-d,web,0
+2026-12-11T22:00:00Z,60,election,US,now 1-d,web,0
+2026-12-11T22:08:00Z,51,election,US,now 1-d,web,0
+2026-12-11T22:16:00Z,68,election,US,now 1-d,web,0
+2026-12-11T22:24:00Z,60,election,US,now 1-d,web,0
+2026-12-11T22:32:00Z,56,election,US,now 1-d,web,0
+2026-12-11T22:40:00Z,57,election,US,now 1-d,web,0
+2026-12-11T22:48:00Z,55,election,US,now 1-d,web,0
+2026-12-11T22:56:00Z,51,election,US,now 1-d,web,0
+2026-12-11T23:04:00Z,50,election,US,now 1-d,web,0
+2026-12-11T23:12:00Z,55,election,US,now 1-d,web,0
+2026-12-11T23:20:00Z,58,election,US,now 1-d,web,0
+2026-12-11T23:28:00Z,55,election,US,now 1-d,web,0
+2026-12-11T23:36:00Z,57,election,US,now 1-d,web,0
+2026-12-11T23:44:00Z,54,election,US,now 1-d,web,0
+2026-12-11T23:52:00Z,53,election,US,now 1-d,web,0
+2026-12-12T00:00:00Z,59,election,US,now 1-d,web,0
+2026-12-12T00:08:00Z,46,election,US,now 1-d,web,0
+2026-12-12T00:16:00Z,55,election,US,now 1-d,web,0
+2026-12-12T00:24:00Z,49,election,US,now 1-d,web,0
+2026-12-12T00:32:00Z,54,election,US,now 1-d,web,0
+2026-12-12T00:40:00Z,54,election,US,now 1-d,web,0
+2026-12-12T00:48:00Z,58,election,US,now 1-d,web,0
+2026-12-12T00:56:00Z,50,election,US,now 1-d,web,0
+2026-12-12T01:04:00Z,49,election,US,now 1-d,web,0
+2026-12-12T01:12:00Z,45,election,US,now 1-d,web,0
+2026-12-12T01:20:00Z,47,election,US,now 1-d,web,0
+2026-12-12T01:28:00Z,55,election,US,now 1-d,web,0
+2026-12-12T01:36:00Z,52,election,US,now 1-d,web,0
+2026-12-12T01:44:00Z,55,election,US,now 1-d,web,0
+2026-12-12T01:52:00Z,54,election,US,now 1-d,web,0
+2026-12-12T02:00:00Z,48,election,US,now 1-d,web,0
+2026-12-12T02:08:00Z,59,election,US,now 1-d,web,0
+2026-12-12T02:16:00Z,58,election,US,now 1-d,web,0
+2026-12-12T02:24:00Z,57,election,US,now 1-d,web,0
+2026-12-12T02:32:00Z,54,election,US,now 1-d,web,0
+2026-12-12T02:40:00Z,49,election,US,now 1-d,web,0
+2026-12-12T02:48:00Z,56,election,US,now 1-d,web,0
+2026-12-12T02:56:00Z,53,election,US,now 1-d,web,0
+2026-12-12T03:04:00Z,54,election,US,now 1-d,web,0
+2026-12-12T03:12:00Z,57,election,US,now 1-d,web,0
+2026-12-12T03:20:00Z,60,election,US,now 1-d,web,0
+2026-12-12T03:28:00Z,61,election,US,now 1-d,web,0
+2026-12-12T03:36:00Z,53,election,US,now 1-d,web,0
+2026-12-12T03:44:00Z,56,election,US,now 1-d,web,0
+2026-12-12T03:52:00Z,59,election,US,now 1-d,web,0
+2026-12-12T04:00:00Z,57,election,US,now 1-d,web,0
+2026-12-12T04:08:00Z,76,election,US,now 1-d,web,0
+2026-12-11T04:08:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T04:16:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T04:24:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T04:32:00Z,18,corruption,US,now 1-d,web,0
+2026-12-11T04:40:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T04:48:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T04:56:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T05:04:00Z,17,corruption,US,now 1-d,web,0
+2026-12-11T05:12:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T05:20:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T05:28:00Z,16,corruption,US,now 1-d,web,0
+2026-12-11T05:36:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T05:44:00Z,22,corruption,US,now 1-d,web,0
+2026-12-11T05:52:00Z,15,corruption,US,now 1-d,web,0
+2026-12-11T06:00:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T06:08:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T06:16:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T06:24:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T06:32:00Z,16,corruption,US,now 1-d,web,0
+2026-12-11T06:40:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T06:48:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T06:56:00Z,16,corruption,US,now 1-d,web,0
+2026-12-11T07:04:00Z,17,corruption,US,now 1-d,web,0
+2026-12-11T07:12:00Z,15,corruption,US,now 1-d,web,0
+2026-12-11T07:20:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T07:28:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T07:36:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T07:44:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T07:52:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T08:00:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T08:08:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T08:16:00Z,16,corruption,US,now 1-d,web,0
+2026-12-11T08:24:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T08:32:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T08:40:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T08:48:00Z,22,corruption,US,now 1-d,web,0
+2026-12-11T08:56:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T09:04:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T09:12:00Z,20,corruption,US,now 1-d,web,0
+2026-12-11T09:20:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T09:28:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T09:36:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T09:44:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T09:52:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T10:00:00Z,20,corruption,US,now 1-d,web,0
+2026-12-11T10:08:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T10:16:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T10:24:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T10:32:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T10:40:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T10:48:00Z,22,corruption,US,now 1-d,web,0
+2026-12-11T10:56:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T11:04:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T11:12:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T11:20:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T11:28:00Z,18,corruption,US,now 1-d,web,0
+2026-12-11T11:36:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T11:44:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T11:52:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T12:00:00Z,15,corruption,US,now 1-d,web,0
+2026-12-11T12:08:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T12:16:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T12:24:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T12:32:00Z,0,corruption,US,now 1-d,web,0
+2026-12-11T12:40:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T12:48:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T12:56:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T13:04:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T13:12:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T13:20:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T13:28:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T13:36:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T13:44:00Z,5,corruption,US,now 1-d,web,0
+2026-12-11T13:52:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T14:00:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T14:08:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T14:16:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T14:24:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T14:32:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T14:40:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T14:48:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T14:56:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T15:04:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T15:12:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T15:20:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T15:28:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T15:36:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T15:44:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T15:52:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T16:00:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T16:08:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T16:16:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T16:24:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T16:32:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T16:40:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T16:48:00Z,14,corruption,US,now 1-d,web,0
+2026-12-11T16:56:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T17:04:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T17:12:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T17:20:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T17:28:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T17:36:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T17:44:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T17:52:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T18:00:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T18:08:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T18:16:00Z,15,corruption,US,now 1-d,web,0
+2026-12-11T18:24:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T18:32:00Z,15,corruption,US,now 1-d,web,0
+2026-12-11T18:40:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T18:48:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T18:56:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T19:04:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T19:12:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T19:20:00Z,13,corruption,US,now 1-d,web,0
+2026-12-11T19:28:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T19:36:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T19:44:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T19:52:00Z,12,corruption,US,now 1-d,web,0
+2026-12-11T20:00:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T20:08:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T20:16:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T20:24:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T20:32:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T20:40:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T20:48:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T20:56:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T21:04:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T21:12:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T21:20:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T21:28:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T21:36:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T21:44:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T21:52:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T22:00:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T22:08:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T22:16:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T22:24:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T22:32:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T22:40:00Z,11,corruption,US,now 1-d,web,0
+2026-12-11T22:48:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T22:56:00Z,7,corruption,US,now 1-d,web,0
+2026-12-11T23:04:00Z,6,corruption,US,now 1-d,web,0
+2026-12-11T23:12:00Z,9,corruption,US,now 1-d,web,0
+2026-12-11T23:20:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T23:28:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T23:36:00Z,10,corruption,US,now 1-d,web,0
+2026-12-11T23:44:00Z,8,corruption,US,now 1-d,web,0
+2026-12-11T23:52:00Z,10,corruption,US,now 1-d,web,0
+2026-12-12T00:00:00Z,11,corruption,US,now 1-d,web,0
+2026-12-12T00:08:00Z,9,corruption,US,now 1-d,web,0
+2026-12-12T00:16:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T00:24:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T00:32:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T00:40:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T00:48:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T00:56:00Z,6,corruption,US,now 1-d,web,0
+2026-12-12T01:04:00Z,10,corruption,US,now 1-d,web,0
+2026-12-12T01:12:00Z,6,corruption,US,now 1-d,web,0
+2026-12-12T01:20:00Z,9,corruption,US,now 1-d,web,0
+2026-12-12T01:28:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T01:36:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T01:44:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T01:52:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T02:00:00Z,9,corruption,US,now 1-d,web,0
+2026-12-12T02:08:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T02:16:00Z,6,corruption,US,now 1-d,web,0
+2026-12-12T02:24:00Z,9,corruption,US,now 1-d,web,0
+2026-12-12T02:32:00Z,6,corruption,US,now 1-d,web,0
+2026-12-12T02:40:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T02:48:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T02:56:00Z,6,corruption,US,now 1-d,web,0
+2026-12-12T03:04:00Z,8,corruption,US,now 1-d,web,0
+2026-12-12T03:12:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T03:20:00Z,11,corruption,US,now 1-d,web,0
+2026-12-12T03:28:00Z,5,corruption,US,now 1-d,web,0
+2026-12-12T03:36:00Z,7,corruption,US,now 1-d,web,0
+2026-12-12T03:44:00Z,13,corruption,US,now 1-d,web,0
+2026-12-12T03:52:00Z,12,corruption,US,now 1-d,web,0
+2026-12-12T04:00:00Z,12,corruption,US,now 1-d,web,0
+2026-12-12T04:08:00Z,10,corruption,US,now 1-d,web,0

@@ -8,7 +8,7 @@ website:
     left: 
       - text: "Home"
         file: index.qmd
-      - text: "Coursework"
+      - text: "EPPS 6323"
         menu:
           - text: "Assignment 1"
             href: posts/Assignment1/index.qmd
@@ -18,6 +18,16 @@ website:
             href: posts/Assignment3/index.qmd
           - text: "Assignment 4"
             href: posts/Assignment4/index.qmd
+      - text: "EPPS 6302"
+        menu:
+          - text: "Assignment 1"
+            href: posts2/Assignment 1/index.qmd
+          - text: "Assignment 2"
+            href: posts2/Assignment2/index.qmd
+          - text: "Assignment 3"
+            href: posts2/Assignment3/index.qmd
+          - text: "Assignment 4"
+            href: posts2/Assignment4/index.qmd
       - text: "CV"
         file: CV.qmd
     right:

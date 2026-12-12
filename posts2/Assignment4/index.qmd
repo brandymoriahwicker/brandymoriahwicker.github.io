@@ -1,0 +1,3 @@
+## Assignment 4
+
+We are collecting city council minutes and other artifacts from meetings. These are public documents and required to be available to the public by Colorado state law. Nevertheless, some city websites may block robot text scripts from the files, in which case we will have to revert to using APIs or manual scraping.

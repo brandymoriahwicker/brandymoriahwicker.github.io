@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "posts2/Assignment4/index.html",
+    "href": "posts2/Assignment4/index.html",
+    "title": "Brandy Moriah Wicker",
+    "section": "",
+    "text": "We are collecting city council minutes and other artifacts from meetings. These are public documents and required to be available to the public by Colorado state law. Nevertheless, some city websites may block robot text scripts from the files, in which case we will have to revert to using APIs or manual scraping."
+  },
+  {
+    "objectID": "posts2/Assignment4/index.html#assignment-4",
+    "href": "posts2/Assignment4/index.html#assignment-4",
+    "title": "Brandy Moriah Wicker",
+    "section": "",
+    "text": "We are collecting city council minutes and other artifacts from meetings. These are public documents and required to be available to the public by Colorado state law. Nevertheless, some city websites may block robot text scripts from the files, in which case we will have to revert to using APIs or manual scraping."
+  },
+  {
+    "objectID": "posts2/Assignment2/index.html",
+    "href": "posts2/Assignment2/index.html",
+    "title": "Brandy Moriah Wicker",
+    "section": "",
+    "text": "When searching trends on Google, every part of the query matters, including the time that the query ran and especially the exact wording fo the queries. The values are not search counts but rather a term’s share of all searches in that place and time, scaled from 0 to 100, with 0 indicating too little search volume to report. Removing or adding a term adjusts the scale of the others.\n\nReproducibility: The R script is repeatable, but the time will change the results. The website has no record.\nProvenance: Both R and the website can show provenance if a data set is produced.\nScale: R can handle many more terms than the website.\nFragility: R depends on gtrendsR pulling accurately from the website, which can break with updates.\n\nThe two charts below show the same query from the website and R. The shows some deviation, attributable to the time difference.\n\n\n\n\n\n\n\n\n\nWebsite chart\n\n\n\n\n\n\n\nR plot"
+  },
+  {
+    "objectID": "posts2/Assignment2/index.html#assignment-2",
+    "href": "posts2/Assignment2/index.html#assignment-2",
+    "title": "Brandy Moriah Wicker",
+    "section": "",
+    "text": "When searching trends on Google, every part of the query matters, including the time that the query ran and especially the exact wording fo the queries. The values are not search counts but rather a term’s share of all searches in that place and time, scaled from 0 to 100, with 0 indicating too little search volume to report. Removing or adding a term adjusts the scale of the others.\n\nReproducibility: The R script is repeatable, but the time will change the results. The website has no record.\nProvenance: Both R and the website can show provenance if a data set is produced.\nScale: R can handle many more terms than the website.\nFragility: R depends on gtrendsR pulling accurately from the website, which can break with updates.\n\nThe two charts below show the same query from the website and R. The shows some deviation, attributable to the time difference.\n\n\n\n\n\n\n\n\n\nWebsite chart\n\n\n\n\n\n\n\nR plot"
+  },
+  {
+    "objectID": "posts2/Assignment2/index.html#r-code",
+    "href": "posts2/Assignment2/index.html#r-code",
+    "title": "Brandy Moriah Wicker",
+    "section": "R Code",
+    "text": "R Code\n\ninstall.packages(\"gtrendsR\")\nlibrary(gtrendsR)\nlibrary(readr)\nTrumpHarrisElection &lt;- gtrends(c(\"Donald Trump\", \"Kamala Harris\", \"election\"),\n                               onlyInterest = TRUE,\n                               geo = \"US\",\n                               gprop = \"web\",\n                               time = \"today+5-y\", # last five years\n                               category = 0)\nthe_df &lt;- TrumpHarrisElection$interest_over_time\nplot(TrumpHarrisElection)\n# Cache the raw pull — the next call will not return the same numbers\nwrite_csv(the_df, paste0(\"gtrends_us_5y_\", Sys.Date(), \".csv\"))\n\nwrite_csv(the_df, paste0(\"/Users/bmwicker/Downloads/time_series_US_20211211-2107_20261211-2107.csv\"))\n\nTrumpHarrisElection &lt;- gtrends(c(\"Donald Trump\", \"Kamala Harris\", \"election\", \"corruption\"),\n                               onlyInterest = TRUE,\n                               geo = \"US\",\n                               gprop = \"web\",\n                               time = \"today+5-y\", # last five years\n                               category = 0)\nthe_df &lt;- TrumpHarrisElection$interest_over_time\nplot(TrumpHarrisElection)\n# Cache the raw pull — the next call will not return the same numbers\nwrite_csv(the_df, paste0(\"gtrends_us_5y_\", Sys.Date(), \".csv\"))\n\nwrite_csv(the_df, paste0(\"/Users/bmwicker/Downloads/time_series_US_20211211-2128_20261211-2128.csv\"))\n\nTrumpHarrisElection &lt;- gtrends(c(\"Donald Trump\", \"Kamala Harris\", \"election\"),\n                               onlyInterest = TRUE,\n                               geo = \"US\",\n                               gprop = \"web\",\n                               time = \"now 1-d\", # last 24 hours\n                               category = 0)\nthe_df &lt;- TrumpHarrisElection$interest_over_time\nplot(TrumpHarrisElection)\n# Cache the raw pull — the next call will not return the same numbers\nwrite_csv(the_df, paste0(\"gtrends_us_5y_\", Sys.Date(), \".csv\"))\n\nwrite_csv(the_df, paste0(\"/Users/bmwicker/Downloads/time_series_US_20261210-2130_20261211-2130.csv\"))\n\nTrumpHarrisElection &lt;- gtrends(c(\"Donald Trump\", \"Kamala Harris\", \"election\", \"corruption\"),\n                               onlyInterest = TRUE,\n                               geo = \"US\",\n                               gprop = \"web\",\n                               time = \"now 1-d\", # last 24 hours\n                               category = 0)\nthe_df &lt;- TrumpHarrisElection$interest_over_time\nplot(TrumpHarrisElection)\n# Cache the raw pull — the next call will not return the same numbers\nwrite_csv(the_df, paste0(\"gtrends_us_5y_\", Sys.Date(), \".csv\"))\n\nwrite_csv(the_df, paste0(\"/Users/bmwicker/Downloads/time_series_US_20261210-2155_20261211-2155.csv\"))"
+  },
+  {
     "objectID": "posts/Assignment4/Lab_ML04b.html#load-data",
     "href": "posts/Assignment4/Lab_ML04b.html#load-data",
     "title": "Assignment 4b: US DOD China Military Power Reports",
@@ -355,6 +390,34 @@
     "title": "Assignment 4",
     "section": "",
     "text": "Part 1\n\nAI Disclosure: The AI models of Claude and ChatGPT were consulted for help with debugging R script and transferring R script to qmd files for website publishing."
+  },
+  {
+    "objectID": "posts2/Assignment 1/index.html#assignment-1",
+    "href": "posts2/Assignment 1/index.html#assignment-1",
+    "title": "Brandy Moriah Wicker",
+    "section": "Assignment 1",
+    "text": "Assignment 1\nThis website was built in RStudio using Quarto. The cosmo theme is used for a clean, professional look. The navigation bar at the top of every page includes links that connect to my content.\nAI Disclosure: The AI models of Claude and ChatGPT were consulted for help with programming and debugging R script and transferring R script to qmd files for website publishing."
+  },
+  {
+    "objectID": "posts2/Assignment3/index.html",
+    "href": "posts2/Assignment3/index.html",
+    "title": "Brandy Moriah Wicker",
+    "section": "",
+    "text": "Colorado by Median Income by County\n::: \n:::"
+  },
+  {
+    "objectID": "posts2/Assignment3/index.html#assignment-3",
+    "href": "posts2/Assignment3/index.html#assignment-3",
+    "title": "Brandy Moriah Wicker",
+    "section": "",
+    "text": "Colorado by Median Income by County\n::: \n:::"
+  },
+  {
+    "objectID": "posts2/Assignment3/index.html#r-code",
+    "href": "posts2/Assignment3/index.html#r-code",
+    "title": "Brandy Moriah Wicker",
+    "section": "R Code",
+    "text": "R Code\n\n# Packages\nlibrary(tidycensus)\n\nWarning: package 'tidycensus' was built under R version 4.4.3\n\nlibrary(tigris)\n\nTo enable caching of data, set `options(tigris_use_cache = TRUE)`\nin your R script or .Rprofile.\n\nlibrary(sf)\n\nWarning: package 'sf' was built under R version 4.4.3\n\n\nLinking to GEOS 3.13.0, GDAL 3.8.5, PROJ 9.5.1; sf_use_s2() is TRUE\n\nlibrary(dplyr)\n\n\nAttaching package: 'dplyr'\n\n\nThe following objects are masked from 'package:stats':\n\n    filter, lag\n\n\nThe following objects are masked from 'package:base':\n\n    intersect, setdiff, setequal, union\n\nlibrary(ggplot2)\n\nWarning: package 'ggplot2' was built under R version 4.4.3\n\nlibrary(readr)\noptions(tigris_use_cache = TRUE)\n# 1) API key — run ONCE in the console, never in this file\n# census_api_key(\"YOUR_CENSUS_KEY\", install = TRUE)\n# 2) Explore variables (no `cache` argument — deprecated and ignored)\nvars &lt;- load_variables(2024, \"acs5\")\nvars |&gt; dplyr::filter(grepl(\"^B19\", name)) |&gt; dplyr::slice_head(n = 10)\n\n# A tibble: 10 × 4\n   name        label                                concept            geography\n   &lt;chr&gt;       &lt;chr&gt;                                &lt;chr&gt;              &lt;chr&gt;    \n 1 B19001A_001 Estimate!!Total:                     Household Income … &lt;NA&gt;     \n 2 B19001A_002 Estimate!!Total:!!Less than $10,000  Household Income … &lt;NA&gt;     \n 3 B19001A_003 Estimate!!Total:!!$10,000 to $14,999 Household Income … &lt;NA&gt;     \n 4 B19001A_004 Estimate!!Total:!!$15,000 to $19,999 Household Income … &lt;NA&gt;     \n 5 B19001A_005 Estimate!!Total:!!$20,000 to $24,999 Household Income … &lt;NA&gt;     \n 6 B19001A_006 Estimate!!Total:!!$25,000 to $29,999 Household Income … &lt;NA&gt;     \n 7 B19001A_007 Estimate!!Total:!!$30,000 to $34,999 Household Income … &lt;NA&gt;     \n 8 B19001A_008 Estimate!!Total:!!$35,000 to $39,999 Household Income … &lt;NA&gt;     \n 9 B19001A_009 Estimate!!Total:!!$40,000 to $44,999 Household Income … &lt;NA&gt;     \n10 B19001A_010 Estimate!!Total:!!$45,000 to $49,999 Household Income … &lt;NA&gt;     \n\n# 3) Parameters (EDIT ME)\nstate_abbr &lt;- \"CO\"\ngeo_level &lt;- \"county\" # options: state, county, tract, block group\nmy_vars &lt;- c(income = \"B19013_001\", # median household income\n             pov = \"B17001_002\", # people below poverty\n             povden = \"B17001_001\") # poverty universe = denominator\nyear_acs &lt;- 2024\nsurvey &lt;- \"acs5\"\n# 4) Download, wide — one row per area, and the sf class survives\nacs_wide &lt;- get_acs(\n  geography = geo_level,\n  variables = my_vars,\n  state = state_abbr,\n  year = year_acs,\n  survey = survey,\n  geometry = TRUE,\n  output = \"wide\"\n)\n\nGetting data from the 2020-2024 5-year ACS\n\n# 5) Derive a rate, and carry its margin of error through\nacs_wide &lt;- acs_wide |&gt;\n  mutate(pov_rate = povE / povdenE,\n         pov_moe = moe_prop(povE, povdenE, povM, povdenM))\n# 6) Map (edit titles/theme)\nggplot(acs_wide) +\n  geom_sf(aes(fill = incomeE), color = NA) +\n  scale_fill_viridis_c(\n    name = \"Median HH Income\",\n    labels = scales::label_dollar()\n  ) +\n  labs(title = paste0(\"ACS \", year_acs, \" 5-year: Median Income — \",\n                      state_abbr, \" (\", geo_level, \")\"),\n       caption = \"Source: U.S. Census Bureau via tidycensus\") +\n  theme_minimal() +\n  theme(text = element_text(family = \"Palatino\"),\n        plot.title = element_text(size = 14, face = \"bold\"),\n        plot.caption = element_text(size = 8),\n        legend.position = \"right\",\n        legend.title = element_text(size = 10),\n        legend.text = element_text(size = 9))\n\n\n\n\n\n\n\n# drop if not installed\n# 7) Table (top/bottom by poverty rate, with MOE)\ntop10 &lt;- acs_wide |&gt;\n  st_drop_geometry() |&gt;\n  arrange(desc(pov_rate)) |&gt;\n  select(NAME, pov_rate, pov_moe, povE, povM) |&gt;\n  slice_head(n = 10)\nbottom10 &lt;- acs_wide |&gt;\n  st_drop_geometry() |&gt;\n  arrange(pov_rate) |&gt;\n  select(NAME, pov_rate, pov_moe, povE, povM) |&gt;\n  slice_head(n = 10)\ntop10\n\n                          NAME  pov_rate    pov_moe povE povM\n1        Bent County, Colorado 0.2836130 0.06359288 1234  277\n2        Baca County, Colorado 0.2461815 0.05178652  822  173\n3       Otero County, Colorado 0.2209283 0.03515945 3946  628\n4     Dolores County, Colorado 0.2162829 0.08429272  526  205\n5    San Juan County, Colorado 0.2127072 0.13307778  154   99\n6    Costilla County, Colorado 0.2100418 0.05185690  753  186\n7     Crowley County, Colorado 0.1941026 0.04103832  757  161\n8  Las Animas County, Colorado 0.1870835 0.03118868 2555  426\n9     Prowers County, Colorado 0.1815669 0.04664345 2102  540\n10 Rio Grande County, Colorado 0.1800725 0.05414111 1988  598\n\nbottom10\n\n                           NAME   pov_rate     pov_moe  povE povM\n1      Douglas County, Colorado 0.03765084 0.004396041 14140 1651\n2     Hinsdale County, Colorado 0.04079602 0.026442535    41   27\n3        Ouray County, Colorado 0.04252806 0.016932299   216   86\n4         Park County, Colorado 0.04959838 0.016624685   883  296\n5        Routt County, Colorado 0.05153890 0.014620831  1276  362\n6       Elbert County, Colorado 0.05283589 0.010603058  1470  295\n7   Broomfield County, Colorado 0.06167976 0.010119589  4681  768\n8  Clear Creek County, Colorado 0.06390159 0.020139169   587  185\n9    Jefferson County, Colorado 0.06681174 0.003882878 38163 2218\n10       Grand County, Colorado 0.07569646 0.025084971  1201  398\n\n# 8) Save outputs\nwrite_csv(st_drop_geometry(acs_wide),\n          paste0(\"acs_\", state_abbr, \"_\", year_acs, \".csv\"))"
   },
   {
     "objectID": "index.html",

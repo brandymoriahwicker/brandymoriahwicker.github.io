@@ -1,2 +1,0 @@
-"0","graphics.off()        # reset all plotting devices"
-"0","par(mfrow = c(1,1))  # single plot (safe)"

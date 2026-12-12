@@ -1,3 +1,0 @@
-"0",""
-"0","tstat_col3 <- textstat_collocations(toks_DOD, size = 3, min_count = 30)"
-"0","head(tstat_col3, 15)"

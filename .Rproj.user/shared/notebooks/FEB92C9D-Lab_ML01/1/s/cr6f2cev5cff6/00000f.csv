@@ -1,7 +1,0 @@
-"0","#| echo: false"
-"0","#| message: false"
-"0","#| warning: false"
-"0",""
-"0","fviz_nbclust(teds_numeric, kmeans, method = ""wss"", k.max = 10) +"
-"0","  labs(title = ""Elbow Method: Optimal Number of Clusters"") +"
-"0","  theme_minimal(base_size = 18)"

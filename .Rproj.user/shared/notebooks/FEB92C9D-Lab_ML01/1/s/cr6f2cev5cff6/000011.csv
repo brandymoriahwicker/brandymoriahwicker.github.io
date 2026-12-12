@@ -1,4 +1,0 @@
-"0",""
-"0","fviz_nbclust(teds_numeric, kmeans, method = ""silhouette"", k.max = 10) +"
-"0","  labs(title = ""Silhouette Method: Optimal Number of Clusters"") +"
-"0","  theme_minimal(base_size = 18)"

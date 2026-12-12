@@ -1,0 +1,79 @@
+## Assignment 2
+
+When searching trends on Google, every part of the query matters, including the time that the query ran and especially the exact wording fo the queries. The values are not search counts but rather a term's share of all searches in that place and time, scaled from 0 to 100, with 0 indicating too little search volume to report. Removing or adding a term adjusts the scale of the others.
+
+-   **Reproducibility:** The R script is repeatable, but the time will change the results. The website has no record.
+
+-   **Provenance:** Both R and the website can show provenance if a data set is produced.
+
+-   **Scale:** R can handle many more terms than the website.
+
+-   **Fragility:** R depends on gtrendsR pulling accurately from the website, which can break with updates.
+
+The two charts below show the same query from the website and R. The shows some deviation, attributable to the time difference.
+
+::: {layout-ncol="2"}
+![Website chart](TrumpHarris4.jpeg)
+
+![R plot](TrumpHarris8.jpeg)
+:::
+
+## R Code
+
+```{r}
+#| eval: false
+install.packages("gtrendsR")
+library(gtrendsR)
+library(readr)
+TrumpHarrisElection <- gtrends(c("Donald Trump", "Kamala Harris", "election"),
+                               onlyInterest = TRUE,
+                               geo = "US",
+                               gprop = "web",
+                               time = "today+5-y", # last five years
+                               category = 0)
+the_df <- TrumpHarrisElection$interest_over_time
+plot(TrumpHarrisElection)
+# Cache the raw pull — the next call will not return the same numbers
+write_csv(the_df, paste0("gtrends_us_5y_", Sys.Date(), ".csv"))
+
+write_csv(the_df, paste0("/Users/bmwicker/Downloads/time_series_US_20211211-2107_20261211-2107.csv"))
+
+TrumpHarrisElection <- gtrends(c("Donald Trump", "Kamala Harris", "election", "corruption"),
+                               onlyInterest = TRUE,
+                               geo = "US",
+                               gprop = "web",
+                               time = "today+5-y", # last five years
+                               category = 0)
+the_df <- TrumpHarrisElection$interest_over_time
+plot(TrumpHarrisElection)
+# Cache the raw pull — the next call will not return the same numbers
+write_csv(the_df, paste0("gtrends_us_5y_", Sys.Date(), ".csv"))
+
+write_csv(the_df, paste0("/Users/bmwicker/Downloads/time_series_US_20211211-2128_20261211-2128.csv"))
+
+TrumpHarrisElection <- gtrends(c("Donald Trump", "Kamala Harris", "election"),
+                               onlyInterest = TRUE,
+                               geo = "US",
+                               gprop = "web",
+                               time = "now 1-d", # last 24 hours
+                               category = 0)
+the_df <- TrumpHarrisElection$interest_over_time
+plot(TrumpHarrisElection)
+# Cache the raw pull — the next call will not return the same numbers
+write_csv(the_df, paste0("gtrends_us_5y_", Sys.Date(), ".csv"))
+
+write_csv(the_df, paste0("/Users/bmwicker/Downloads/time_series_US_20261210-2130_20261211-2130.csv"))
+
+TrumpHarrisElection <- gtrends(c("Donald Trump", "Kamala Harris", "election", "corruption"),
+                               onlyInterest = TRUE,
+                               geo = "US",
+                               gprop = "web",
+                               time = "now 1-d", # last 24 hours
+                               category = 0)
+the_df <- TrumpHarrisElection$interest_over_time
+plot(TrumpHarrisElection)
+# Cache the raw pull — the next call will not return the same numbers
+write_csv(the_df, paste0("gtrends_us_5y_", Sys.Date(), ".csv"))
+
+write_csv(the_df, paste0("/Users/bmwicker/Downloads/time_series_US_20261210-2155_20261211-2155.csv"))
+```
